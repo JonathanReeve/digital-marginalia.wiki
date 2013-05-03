@@ -1,0 +1,5 @@
+ * [Notes from a 2013 Harvard conference on annotation](https://hackpad.com/Annotation-sjx1Xt3PzQb)
+ * [Hypothesis](https://github.com/hypothesis/h/wiki/roadmap)
+ * [I Annotate Conference](http://iannotate.org/)
+    - [Agenda and Notes](https://docs.google.com/document/d/1qqJrhYCT78ryB0SToYEWhBPE43LxveGK33T1LC_N-H0/edit) 
+    - [Video](http://www.youtube.com/user/hypths?feature=watch)
