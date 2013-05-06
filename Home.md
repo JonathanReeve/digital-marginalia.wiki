@@ -1,1 +1,1 @@
-Welcome to the digital-marginalia wiki! [[Other Annotation Projects]]
+Welcome to the digital-marginalia wiki! 
