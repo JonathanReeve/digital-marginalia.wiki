@@ -17,8 +17,6 @@ possible on the paragraph level. Furthermore, comments on comments are
 not allowed, thereby restricting the ability to begin a conversation in
 the margins.
 
- 
-
 [CommentPress](http://www.futureofthebook.org/commentpress/): This
 Wordpress plugin allows all users of the Wordpress content management
 system to add annotation functionality to their website. This modularity
