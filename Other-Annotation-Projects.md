@@ -57,6 +57,8 @@ Foundation in conjunction with W3C annotation standards. Since it is an
 open-source project, we will most likely be using some of its code as
 the basis for our project.
 
+[Genius](https://genius.com/): [TODO: Add critique]
+
 Single-Text Annotation Projects of Note:
 ----------------------------------------
 
